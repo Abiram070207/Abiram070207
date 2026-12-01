@@ -9,9 +9,9 @@
 
 <p align="center">
   <a href="mailto:abiram.r1010@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/abiram070207"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Abiram070207"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://kaggle.com/YOUR_KAGGLE"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://abiram-r.web.app"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firebase&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -22,6 +22,7 @@
 - 🤖 Interested in **Machine Learning, Deep Learning & AI**
 - 🌱 Currently learning **DevOps & iOS app development**
 - 🤝 Looking for collaborations on **AI, Data Science & ML**
+- 🌍 Portfolio: [abiram-r.web.app](https://abiram-r.web.app)
 - 📫 Reach me at [abiram.r1010@gmail.com](mailto:abiram.r1010@gmail.com)
 
 ---
@@ -111,18 +112,6 @@
 
 ---
 
-## 📈 Activity Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Abiram070207&theme=react-dark&hide_border=true&area=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Abiram070207&theme=github&hide_border=true&area=true" />
-    <img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Abiram070207&theme=react-dark&hide_border=true&area=true" />
-  </picture>
-</p>
-
----
-
 ## 🐍 Contribution Snake
 
 <p align="center">
@@ -139,8 +128,9 @@
 
 <p align="center">
   <a href="mailto:abiram.r1010@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/abiram070207"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Abiram070207"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://abiram-r.web.app"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firebase&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>⭐ Open to collaborations on AI, Data Science & ML projects. Let's build something great!</i></p>
