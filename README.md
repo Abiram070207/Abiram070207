@@ -1,10 +1,5 @@
-<h1 align="center">Hi, I'm Abiram R 👋</h1>
-
-<h3 align="center">Software Developer | Full Stack | Android | AI & Machine Learning</h3>
-
 <p align="center">
-  B.Tech AI & Data Science @ Rajalakshmi Institute of Technology · BS Data Science @ IIT Madras<br/>
-  📍 Chennai, Tamil Nadu, India
+  <img src="./assets/hero.svg" alt="Abiram R - Software Developer | Full Stack | Android | AI & Machine Learning" width="100%" />
 </p>
 
 <p align="center">
